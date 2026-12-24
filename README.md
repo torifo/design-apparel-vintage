@@ -26,7 +26,7 @@ FRAY is a fictional brand created for this design study. It is not a real brand,
 - **Color**: Oatmeal `#F2EBE0` × terracotta `#8B5C3E` × deep walnut `#3D3028`
 - **Typography**: Playfair Display (display) × DM Serif Text (body)
 - **Aesthetic**: Letterpress poster × vintage shop shelf
-- **UX**: Paper texture overlay, intentionally irregular grid, sepia image filter, text-heavy philosophy section
+- **UX**: Paper texture overlay, intentionally irregular grid, sepia image filter, text-heavy philosophy section, a thread divider that quivers when plucked
 
 ## Tech Stack
 
@@ -86,7 +86,7 @@ FRAYは、このデザイン研究のために作成した架空ブランドで�
 - **カラー**: オートミール × テラコッタ × 深ウォルナット
 - **フォント**: Playfair Display（見出し）× DM Serif Text（本文）
 - **世界観**: 活版印刷ポスター × 古着屋の棚
-- **UX**: 紙テクスチャ、不規則グリッド、セピアフィルター、テキスト重視の哲学セクション
+- **UX**: 紙テクスチャ、不規則グリッド、セピアフィルター、テキスト重視の哲学セクション、引くとふるえる区切りの糸
 
 ## 技術
 
